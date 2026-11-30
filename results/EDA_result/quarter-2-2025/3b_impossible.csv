@@ -1,0 +1,8 @@
+,trips,% of trips
+duration negative,0,0.0
+duration exactly 0,0,0.0
+start coordinate = 0,0,0.0
+end coordinate = 0,3,2.341888747326051e-05
+start outside NYC area box,0,0.0
+end outside NYC area box,3,2.341888747326051e-05
+stored in another quarter's file (assigned here by start time),780,0.006088910743047732

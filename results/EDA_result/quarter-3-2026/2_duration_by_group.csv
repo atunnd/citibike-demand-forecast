@@ -1,0 +1,5 @@
+member_casual,rideable_type,count,mean,std,min,25%,50%,75%,max
+casual,classic_bike,725042.0,26.69,86.92,1.0,9.26,15.97,26.83,1499.98
+casual,electric_bike,2361245.0,18.13,23.1,1.0,7.45,12.41,21.17,1500.43
+member,classic_bike,3374004.0,12.49,38.92,1.0,4.58,8.05,14.41,1500.64
+member,electric_bike,8761068.0,12.04,10.97,1.0,5.49,9.18,15.33,1499.93

@@ -1,0 +1,22 @@
+{
+  "stations_seen_in_window": 2676,
+  "stations_eligible": 2382,
+  "stations_starting_after_window_start": 331,
+  "exclusion_reasons": {
+    "no_trips_end_of_train": 98,
+    "too_new": 75,
+    "too_quiet": 56,
+    "no_train_activity": 50,
+    "no_trips_end_of_train;too_quiet": 14,
+    "too_new;too_quiet": 1
+  },
+  "hours_in_window": 16056,
+  "grid_rows": 36323304,
+  "grid_zero_trip_share": 0.40160162742904665,
+  "grid_rows_not_in_service": 1336968,
+  "stations_with_a_closure": 612,
+  "departures_in_window_all_stations": 85939932,
+  "arrivals_in_window_all_stations": 85748610,
+  "departures_kept_share": 0.9750682604682536,
+  "arrivals_kept_share": 0.974638924176147
+}

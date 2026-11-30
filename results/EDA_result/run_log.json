@@ -1,0 +1,7 @@
+{
+  "dropped_trips_outside_selected_quarters": {
+    "2024-Q4 (from file 202501)": 207
+  },
+  "runtime_s": 178.9,
+  "raw_folder": "/Users/MAC/Desktop/SUTD/citibike-demand-forecast 2/data_raw"
+}

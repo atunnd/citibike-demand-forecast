@@ -1,0 +1,93 @@
+{
+  "target_regression": "net_flow",
+  "target_classification": "high_imbalance",
+  "id_columns": [
+    "station_id",
+    "ts"
+  ],
+  "split_column": "split",
+  "use_rows": "use_row == True  (has_full_history & in_service)",
+  "feature_groups": {
+    "calendar": [
+      "hour",
+      "dow",
+      "is_weekend",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "calendar_optional": [
+      "is_us_federal_holiday"
+    ],
+    "lags": [
+      "arrivals_lag1",
+      "arrivals_lag2",
+      "arrivals_lag3",
+      "arrivals_lag24",
+      "arrivals_lag168",
+      "departures_lag1",
+      "departures_lag2",
+      "departures_lag3",
+      "departures_lag24",
+      "departures_lag168",
+      "net_flow_lag1",
+      "net_flow_lag2",
+      "net_flow_lag3",
+      "net_flow_lag24",
+      "net_flow_lag168"
+    ],
+    "rolling": [
+      "arrivals_roll3_mean",
+      "arrivals_roll24_mean",
+      "departures_roll3_mean",
+      "departures_roll24_mean",
+      "net_flow_roll3_mean",
+      "net_flow_roll24_mean",
+      "activity_roll24_sum"
+    ],
+    "history": [
+      "hist_arrivals_dowhour_mean",
+      "hist_departures_dowhour_mean",
+      "hist_net_flow_dowhour_mean",
+      "hist_dowhour_n_weeks"
+    ]
+  },
+  "baseline_columns": {
+    "same_hour_last_week": "net_flow_lag168",
+    "station_dow_hour_mean_expanding": "hist_net_flow_dowhour_mean",
+    "station_dow_hour_mean_train_fixed": "see dowhour_mean() in prepare_training_data.py"
+  },
+  "label_rule": {
+    "station": "|net_flow| >= max(3.0, q0.95 of station train |net_flow|)",
+    "global_threshold": 5.0,
+    "fitted_on": "split == 'train'"
+  },
+  "split_boundaries": {
+    "train": [
+      "2025-01-01 00:00:00",
+      "2026-08-31 23:00:00"
+    ],
+    "val": [
+      "2026-09-01 00:00:00",
+      "2026-09-30 23:00:00"
+    ],
+    "test": [
+      "2026-10-01 00:00:00",
+      "2026-10-31 23:00:00"
+    ]
+  },
+  "rows": {
+    "train": 31284240,
+    "val": 1635912,
+    "test": 1668120
+  },
+  "positive_rate_high_imbalance": {
+    "train": 0.048160223805980264,
+    "val": 0.0713681420516507,
+    "test": 0.06819713210080809
+  },
+  "positive_rate_high_imbalance_global": {
+    "train": 0.06912400620887706,
+    "val": 0.08520996239406521,
+    "test": 0.08250005994772558
+  }
+}

@@ -1,0 +1,7 @@
+,trips,% of trips
+duration < 1 min,0,0.0
+duration > 3 hours,23776,0.15442077530971834
+duration > 24 hours,3294,0.021393928073276086
+duration over 25 hours,4,2.5979269062873205e-05
+same start and end station,341678,2.219136173716098
+same station AND < 1 min,0,0.0

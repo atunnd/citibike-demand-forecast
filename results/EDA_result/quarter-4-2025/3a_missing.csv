@@ -1,0 +1,11 @@
+,missing,missing %
+start_station_id,5677,0.05543837575812735
+end_station_id,27213,0.26574678870986784
+start_lat,5677,0.05543837575812735
+start_lng,5677,0.05543837575812735
+end_lat,27180,0.26542452934752536
+end_lng,27180,0.26542452934752536
+rideable_type,0,0.0
+member_casual,0,0.0
+started_at,0,0.0
+duration_min,0,0.0

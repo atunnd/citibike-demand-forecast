@@ -1,0 +1,5 @@
+,count
+station IDs with more than one name,0
+station names with more than one ID,70
+station IDs whose latitude varies by more than 200 m,0
+duplicated ride_id,0

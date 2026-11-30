@@ -1,0 +1,14 @@
+,value
+count,2215.0
+mean,4620.551693002258
+std,5629.787639692615
+min,1.0
+10%,384.0
+25%,739.5
+50%,2140.0
+75%,6767.0
+90%,12681.800000000008
+max,39455.0
+"busiest 10% of stations, % of departures",38.69643350221925
+"busiest 25% of stations, % of departures",69.35894026120614
+"busiest 50% of stations, % of departures",90.47255944146683

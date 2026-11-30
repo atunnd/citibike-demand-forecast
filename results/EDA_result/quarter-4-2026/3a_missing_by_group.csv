@@ -1,0 +1,5 @@
+rideable_type,member_casual,start_missing %,end_missing %
+classic_bike,casual,0.0,0.22
+classic_bike,member,0.0,0.047
+electric_bike,casual,0.109,0.618
+electric_bike,member,0.07,0.295
